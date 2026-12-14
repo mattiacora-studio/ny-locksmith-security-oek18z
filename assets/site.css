@@ -275,4 +275,15 @@ input[type=file]::file-selector-button{margin-right:.875rem;min-height:2.125rem;
 @media (max-width:22rem) and (max-height:600px){.pane-win{aspect-ratio:4/1}.pane-door h1{font-size:1.625rem}.pane-door{padding-top:1rem}}
 
 .rel{list-style:none;margin:.75rem 0 0;padding:0}.rel li{border-bottom:1px solid var(--steel-300)}.rel .link{min-height:3.25rem}
-.rows dt a{display:inline-block;padding-block:.25rem;margin-block:-.25rem}
+
+
+.svc{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(2rem,5vw,4.5rem);align-items:start}
+.svc .plain div:last-child{border-bottom:1px solid var(--steel-200)}
+.svc-side{background:var(--steel-100);padding:clamp(1.5rem,2.5vw,2.25rem)}
+.svc-side h2{font-size:var(--d-s)}.svc-side p{margin-top:.75rem}.svc-side h3{margin-top:1.75rem}
+/* Rows that have their own page: the whole row opens it */
+.rows .go{position:relative;padding-right:2.5rem;min-height:3.25rem}
+.rows .go a{text-decoration-thickness:2px}.rows .go a::after{content:"";position:absolute;inset:0}
+.rows .go::after{content:"";position:absolute;right:.5rem;top:50%;width:.5625rem;height:.5625rem;border-right:2px solid var(--ink);border-top:2px solid var(--ink);transform:translateY(-50%) rotate(45deg);transition:transform .25s var(--ease)}
+.rows .go:hover::after{transform:translate(4px,-50%) rotate(45deg)}
+@media (max-width:60rem){.svc{grid-template-columns:minmax(0,1fr)}}
